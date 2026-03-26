@@ -24,6 +24,10 @@ export const metadata: Metadata = {
   description:
     "The AI-powered mobile wallet for seamless cross-border payments using simple chat or voice commands. Built on Stellar.",
   alternates: {
+    languages: {
+      'en': '/',
+      'x-default': '/',
+    },
     canonical: "/",
   },
   openGraph: {
